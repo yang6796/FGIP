@@ -1,0 +1,11 @@
+# Install PyTorch 2.1.0+cu121 and torchvision 0.16.0+cu121 separately first.
+# Install the bundled Detectron2 package with `python -m pip install -e .` afterwards.
+numpy==1.26.4
+diffdist==0.1
+fire==0.7.1
+ftfy==6.1.1
+info-nce-pytorch==0.1.4
+scikit-learn==1.3.0
+timm==0.6.13
+opencv-python-headless==4.9.0.80
+xformers==0.0.22.post7
