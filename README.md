@@ -6,8 +6,8 @@ This repository provides the inference code and selected checkpoints for our cro
 
 We use COCO as the source domain and ArTaxOr, Clipart1k, DIOR, DeepFish, NEU-DET, and UODD as target domains. Following CD-ViTO, our experiments adopt a pre-training, fine-tuning, and testing pipeline, with the COCO-pretrained weights obtained from [DE-ViT](https://github.com/mlzxy/devit). Therefore, only the target-domain datasets are required to conduct our experiments.
 The target datasets are available through the following links. 
-- [Google Drive](https://drive.google.com/drive/folders/16SDv_V7RDjTKDk8uodL2ubyubYTMdd5q?usp=drive_link)
-- [Baidu Netdisk](https://pan.baidu.com/s/1MpTwmJQF6GtmnxauVUPNAw?pwd=ni5j) (access code: ni5j)
+ [Google Drive](https://drive.google.com/drive/folders/16SDv_V7RDjTKDk8uodL2ubyubYTMdd5q?usp=drive_link)
+ [Baidu Netdisk](https://pan.baidu.com/s/1MpTwmJQF6GtmnxauVUPNAw?pwd=ni5j) (access code: ni5j)
 Organize the datasets in COCO format under the datasets/ directory. The dataset directory names are ArTaxOr, clipart1k, DIOR, FISH, NEUDET, and UODD, with the following structure:
 
 datasets/<dataset>/
@@ -39,13 +39,13 @@ If your CUDA version differs, install a matching PyTorch/torchvision build befor
 ## Checkpoints and evaluation
 
 Checkpoint download:
-- [vitl] https://pan.quark.cn/s/90fa4cf196de
-- [weights] https://pan.quark.cn/s/66db5ce94233
+[vitl] https://pan.quark.cn/s/90fa4cf196de
+[weights] https://pan.quark.cn/s/66db5ce94233
 The download must include the 18 final checkpoints, the ViT-L background prototype, and the matching class prototypes. Extract the folders into the repository root without changing their names:
 
 FGIP/
-├── output/vitl/<dataset>_<shot>shot/model_final.pth
-├── weights/initial/background/background_prototypes.vitl14.pth
+── output/vitl/<dataset>_<shot>shot/model_final.pth
+── weights/initial/background/background_prototypes.vitl14.pth
 
 output/vitl/ contains the trained models; weights/ contains the background prototype needed during model construction. The base YAML for each run points to its class-prototype file in prototypes_init/.
 
