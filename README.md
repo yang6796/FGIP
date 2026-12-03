@@ -39,8 +39,8 @@ If your CUDA version differs, install a matching PyTorch/torchvision build befor
 ## Checkpoints and evaluation
 
 Checkpoint download:
-[vitl] https://pan.quark.cn/s/90fa4cf196de
-[weights] https://pan.quark.cn/s/66db5ce94233
+[vitl] https://pan.quark.cn/s/90fa4cf196de or https://pan.baidu.com/s/1-UN0lZBY5O24OMxuI5HRTw?pwd=rcnt 
+[weights] https://pan.quark.cn/s/66db5ce94233 or https://pan.baidu.com/s/1E11J2umGhMPYKRaaJuRRwQ?pwd=ygsk
 The download must include the 18 final checkpoints, the ViT-L background prototype, and the matching class prototypes. Extract the folders into the repository root without changing their names:
 
 FGIP/
